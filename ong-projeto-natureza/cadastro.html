@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cadastro de Voluntário — ONG Projeto Natureza</title>
+<link rel="stylesheet" href="assets/css/style.css"></head>
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<a href="index.html" class="brand"><img src="assets/images/logo.svg" alt="Logo ONG Projeto Natureza" class="logo"></a>
+<nav><ul class="menu">
+<li><a href="index.html">Início</a>
+<li><a href="projetos.html">Projetos</a>
+<li><a href="cadastro.html">Seja Voluntário</a>
+<li><a href="doar.html">Doar Agora</a>
+</ul></nav>
+</div></header>
+<main class="container">
+<h1>Cadastro de Voluntário</h1>
+<form id="form-voluntario" novalidate>
+<fieldset><legend>Dados pessoais</legend>
+<label for="nome">Nome completo</label>
+<input type="text" id="nome" name="nome" required>
+<label for="email">E-mail</label><input type="email" id="email" name="email" required>
+<label for="telefone">Telefone</label><input type="tel" id="telefone" name="telefone" placeholder="(xx) xxxxx-xxxx">
+</fieldset>
+<fieldset><legend>Preferências</legend>
+<label for="area">Área de interesse</label>
+<select id="area" name="area">
+<option value="educacao">Educação</option>
+<option value="saude">Saúde</option>
+<option value="meioambiente">Meio Ambiente</option>
+</select>
+<label for="disponibilidade">Disponibilidade semanal (horas)</label>
+<input type="number" id="disponibilidade" name="disponibilidade" min="1" max="40">
+</fieldset>
+<div class="actions">
+<button type="submit">Enviar cadastro</button>
+<button type="reset">Limpar</button>
+</div>
+<p id="form-msg" class="visually-hidden" role="status" aria-live="polite"></p>
+</form>
+</main>
+<footer class="site-footer"><p><a href="index.html">← Voltar para o início</a></p></footer>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>
